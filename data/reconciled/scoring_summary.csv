@@ -1,0 +1,7 @@
+source,n_rows,n_scorable,n_excluded_no_erp_truth,n_linked,precision,recall,match_method
+CRM,592,570,22,570,1.0,1.0,overall
+CRM,556,556,0,556,1.0,1.0,exact_email only
+CRM,36,14,22,14,1.0,1.0,fuzzy_name only
+Tracker,1305,1266,39,1266,0.9984,0.9984,overall
+Tracker,1164,1129,35,1129,1.0,1.0,exact_email only
+Tracker,141,137,4,137,0.9854,0.9854,fuzzy_name only
